@@ -1,54 +1,67 @@
-h1. How to make nested models
+# How to make nested models
 
 This describes how to set up a nested resource where categories has many products. 
 
-h2. Categories set up
+## Categories set up
 
-<pre><code>rails g koi:admin_controller category name:string --orderable
-</code></pre>
+```bash
+rails generate koi:admin_controller category name:string --orderable
+```
 
 The generator will add the route at the top of the file. Copy this into the admin namespace group
 
-<pre><code>resources :categories do
+```ruby
+resources :categories do
   collection { put 'sort' }
 end
-</code></pre>
+```
 
 Add the new model to the initializer koi.rb so that it shows in the admin drop down
 
-<pre><code>Koi::Menu.items = {
+```ruby
+Koi::Menu.items = {
   "Categories" => "/admin/categories"
 }
-</code></pre>
+```
 
-h2. Products set up
+## Products set up
 
-<pre><code>rails g koi:admin_controller product category_id:integer name:string description:text 
-</code></pre>
+```bash
+rails generate koi:admin_controller product category_id:integer name:string description:text 
+```
 
 This should be nested in categories so go to routes and delete the generated resource at the top and nest it in categories
-<pre><code>resources :categories do
-  collection { put 'sort' }
+
+```ruby
+resources :categories do
+  put :sort, on: :collection
   resources :products 
 end
-</code></pre>
+```
 
-h2. Update categories model
+## Update categories model
 
 We now need to make the relationship and update crud.config so that it shows the related link to products on the categories index page.
 
-<pre><code>has_many :products
+```ruby
+class Product < ActiveRecord::Base
+  has_many :products
 
-crud.config do
-  config :admin do
-    index fields: [:name],
-          relations: [:products]
+  crud.config do
+    config :admin do
+      index fields: [:name],
+            relations: [:products]
+    end
   end
 end
-</code></pre>
+```
 
-h2. Update products controller
+## Update products controller
 
 Inherited resources now needs to know about the relationship and you can do it like this
-<pre><code>belongs_to :category</code></pre>
-  
+
+```ruby
+class Admin::ProductsController < Koi::AdminCrudController
+  belongs_to :category
+end
+```
