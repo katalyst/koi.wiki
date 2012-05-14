@@ -1,1 +1,2 @@
-Welcome to the koi wiki!
+
+[[Creating nested resources]]
