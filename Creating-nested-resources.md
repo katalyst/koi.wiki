@@ -2,13 +2,13 @@
 
 This describes how to set up a nested resource where categories has many products. 
 
-## Categories Koi Scaffold
+### Categories Koi Scaffold
 
 ```bash
 rails generate koi:admin_controller category name:string --orderable
 ```
 
-The generator will add the route at the top of the file.
+Remove the default route added by the generator and add this.
 
 ```ruby
 # config/routes.rb
@@ -19,7 +19,7 @@ namespace :admin do
 end
 ```
 
-Add the new model to the initializer koi.rb so that it shows in the admin drop down
+Add the new path to the initializer koi.rb so that it shows in the admin module drop down
 
 ```ruby
 # config/initializers/koi.rb
@@ -28,13 +28,13 @@ Koi::Menu.items = {
 }
 ```
 
-## Products Koi Scaffold
+### Products Koi Scaffold
 
 ```bash
 rails generate koi:admin_controller product category_id:integer name:string description:text 
 ```
 
-This should be nested in categories so go to routes and delete the generated resource at the top and nest it in categories
+Remove the default route added by the generator and add this. Make sure you nest _resources :products_ route within categories namespace.
 
 ```ruby
 # config/routes.rb
@@ -46,9 +46,9 @@ namespace :admin do
 end
 ```
 
-## Update categories model
+### Update categories model
 
-We now need to make the relationship and update crud.config so that it shows the related link to products on the categories index page.
+We now need to add the relationship and update crud.config so that it shows the related link to products on the categories index page and a back button on products index page.
 
 ```ruby
 # app/model/category.rb
@@ -64,9 +64,9 @@ class Category < ActiveRecord::Base
 end
 ```
 
-## Update products controller
+### Update products controller
 
-Inherited resources now needs to know about the relationship and you can do it like this
+Inherited resources now needs to know about the relationship and you can add it like this
 
 ```ruby
 # app/controllers/admin/products_controller.rb
