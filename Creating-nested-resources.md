@@ -44,7 +44,7 @@ end
 We now need to make the relationship and update crud.config so that it shows the related link to products on the categories index page.
 
 ```ruby
-class Product < ActiveRecord::Base
+class Category < ActiveRecord::Base
   has_many :products
 
   crud.config do
