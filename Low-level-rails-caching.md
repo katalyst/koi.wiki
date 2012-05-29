@@ -1,5 +1,3 @@
-## Low level rails caching
-
 #### Why use low level caching, and what should it be used for?
 
 Best use is for an application which shares data across multiple pages, e.g. a list of menu items for a CMS. 
