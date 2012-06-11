@@ -29,7 +29,7 @@ rake db:create
 ### Setup the database
 
 ```bash
-rake db:create && rake db:setup
+rake db:setup
 ```
 
 ### Link it up with powder
