@@ -15,7 +15,7 @@ cd into the directory and accept the rmvc file
 cd app
 ```
 
-### Copy the database sample file
+### Copy the database.yml sample
 
 ```bash
 cp config/database.yml.sample config/database.yml
