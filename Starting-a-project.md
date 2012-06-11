@@ -15,6 +15,12 @@ cd into the directory and accept the rmvc file
 cd app
 ```
 
+### Copy the database sample file
+
+```bash
+cp config/database.yml.sample config/database.yml
+```
+
 ### Run bundle
 
 ```bash
