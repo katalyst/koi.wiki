@@ -1,15 +1,73 @@
+Create new project with the `koi` template:
+
 ```bash
-rails new project_name -d mysql -m https://raw.github.com/katalyst/koi/v1.0.0.beta/lib/templates/application/app.rb
+> rails new project-name -d mysql -m https://raw.github.com/katalyst/koi/v1.0.0.beta/lib/templates/application/app.rb
 ```
 
-Accept rvmrc file by cd..ing into the project directory
+If this worked, you probably have the project up and running. In that case, change into the directory and start the server. Otherwise...
+
+Accept the `.rvmrc` file by changing into the project directory:
 
 ```bash
-cd project_name
+> cd project_name
+
+Using ~/.rvm/gems/ruby-1.9.2-p290 with gemset koi-gem
 ```
 
-Start the server
+Install your project's gems:
 
 ```bash
-rails server
+> bundle install
+```
+
+Make sure the `config/database.yml` is good-to-go, and create the database:
+
+```bash
+> bundle exec rake db:create
+```
+
+Import the migrations from `koi`:
+
+```bash
+> bundle exec rake koi:install:migrations
+
+Copied migration 20120622021833_create_nav_items.koi.rb from koi
+Copied migration 20120622021834_create_pages.koi.rb from koi
+Copied migration 20120622021835_create_assets.koi.rb from koi
+...
+```
+
+Bring the database up-to-date:
+
+```bash
+> bundle exec rake migrate
+
+==  CreateNavItems: migrating =================================================
+-- create_table(:nav_items)
+   -> 0.1110s
+-- add_index(:nav_items, :url)
+   -> 0.1928s
+-- add_index(:nav_items, :navigable_id)
+   -> 0.1584s
+-- add_index(:nav_items, :navigable_type)
+   -> 0.1523s
+==  CreateNavItems: migrated (0.6149s) ========================================
+...
+```
+
+Start the server by either running Webrick:
+
+```bash
+> rails server
+
+=> Booting WEBrick
+...
+```
+
+Or linking up Powder:
+
+```bash
+> powder link
+
+Your application is now available at http://project-name.dev/
 ```
