@@ -1,6 +1,6 @@
 [[Starting a project]]
 
-[[Creating a blank project]]
+[[Creating a new project]]
 
 [[Creating nested resources]]
 
