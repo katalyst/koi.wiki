@@ -1,4 +1,4 @@
-[[Starting a project]]
+[[Joining an existing project]]
 
 [[Creating a new project]]
 
