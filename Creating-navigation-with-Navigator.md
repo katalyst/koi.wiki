@@ -1,8 +1,12 @@
+## Introduction
+
 `Navigator` is an alternative to `Simple Navigation` for building menu-like structures from the `NavItem` tree.
 
 An instance of `Navigator` is essentially view-level representation of a `NavItem`. Like the corresponding `NavItem`, a `Navigator` has `children`, `ancestors`, `descendants`, `url`, `admin_url` and everything else.
 
 While the navigation methods (like `children`) for a `NavItem` are translated into SQL queries by the `awesome_nested_set` plugin, the corresponding methods for a `Navigator` are all memoized. In fact, only one query is used to build the entire `Navigator` tree, which is then used by all menus on the page.
+
+## Highlighting
 
 Highlight information is also only calculated once, and is [based on a heuristic](https://github.com/katalyst/koi/blob/feature/v1.0.0/navitex/app/helpers/koi/navigation_helper/navigator.rb#L126) similar to how CSS selector precedence is calculated. Effectively:
 
@@ -21,18 +25,22 @@ The method to check whether a `Navigator` node is highlighted is [`is_path_highl
 * The `root.path_highlight` then represents the highest score for the whole tree
 * So we want to highlight anything with the same score as `root.path_highlight`
 
+## Visibility
+
 The other functionality that Navigator provides is a way to determine the visiblity of a node. It's all wrapped up in the [`is_visible?`](https://github.com/katalyst/koi/blob/feature/v1.0.0/navitex/app/helpers/koi/navigation_helper/navigator.rb#L164) method, which combines the supplied `if` and `unless` procs, and `is_mobile` field from `NavItem`.
 
 All of the navigator methods like `children` and `ancestors` have `visible_` counterparts, which simply restrict the selection accordingly:
 
-visible_children              => children.select &:is_visible?
-self_and_visible_children     => [self] + visible_children
-visible_ancestors             => ancestors.drop_while &:is_hidden?
-visible_ancestors_and_self    => visible_ancestors + [self]
-visible_descendants           => descendants.select &:is_visible?
-self_and_visible_descendants  => [self] + visible_descendants
+    visible_children              => children.select &:is_visible?
+    self_and_visible_children     => [self] + visible_children
+    visible_ancestors             => ancestors.drop_while &:is_hidden?
+    visible_ancestors_and_self    => visible_ancestors + [self]
+    visible_descendants           => descendants.select &:is_visible?
+    self_and_visible_descendants  => [self] + visible_descendants
 
 Note the differing interpretations of `visible`, e.g. invisible ancestors are dropped.
 
 Also note that ancestors are returned root first, with `visible_ancestors_and_self` running from the visible `root` to `self`.
+
+## View building
 
