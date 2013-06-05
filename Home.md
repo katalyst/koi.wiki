@@ -2,11 +2,14 @@
 
 Thank you for choosing Koi, the CMS for content enthusiasts.
 
-## Working with Koi projects
+## Setting up a Koi project
 
 [[Joining an existing project]]
 
 [[Creating a new project]]
 
+## Working with a Koi project
+
 [[Creating nested resources]]
 
+[[Creating navigation using Navigator]]
