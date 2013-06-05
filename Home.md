@@ -12,4 +12,4 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 [[Creating nested resources]]
 
-[[Creating navigation using Navigator]]
+[[Creating navigation with Navigator]]
