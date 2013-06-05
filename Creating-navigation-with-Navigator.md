@@ -1,3 +1,5 @@
+All Koi links in this document reference the `navitex` branch of Koi, which (hopefully) will be merged into Koi soon. Bear that in mind if you find broken links, or better still update them!
+
 ## Introduction
 
 `Navigator` is an alternative to `Simple Navigation` for building menu-like structures from the `NavItem` tree.
@@ -54,6 +56,8 @@ The `nav` method can return any `Navigator` by `NavItem` `id` or `key`. Will als
 
 From any one of these starting points, the navigation methods can be used to "walk" around the tree. From there, the helper methods `link_to` and `content_tag` can be used to render individual `Navigators`.
 
+### LinkTo
+
 The `link_to` method is the same as the Rails default, except title and url are provided by the `Navigator`:
 
     <%= nav.link_to class: 'foo' %>
@@ -101,15 +105,21 @@ Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master
       <% end %>
     <% end %>
 
+### ContentTag
+
+The `content_tag` method behaves like `link_to` with regards to options, although there is no default `url` and `title`.
+
+It's useful for decorating `<li>` tags based on highlight, as seen in [this example from `sap-v3`](https://github.com/katalyst/sap-v3/blob/master/app/views/layouts/sap.html.erb#L20).
+
 ## Examples
 
 The full list of projects using `Navigator` as at June 2013 is:
 
-ait-v2
-bio-v2
-bsa-v3
-chs-v2
-ctb-v2
-gro-v2
-jdr-v3
-sap-v3
+[ait-v2](https://github.com/katalyst/ait-v2/blob/master/app/views/layouts/_header_menu.html.erb#L98)
+[bio-v2](https://github.com/katalyst/bio-v2/blob/master/app/views/layouts/bioinnovation.html.erb#L96)
+[bsa-v3](https://github.com/katalyst/bsa-v3/blob/master/app/views/layouts/shared.html.erb#L13)
+[chs-v2](https://github.com/katalyst/chs-v2/blob/master/app/views/layouts/_header.html.erb#L8)
+[gro-v2](https://github.com/katalyst/gro-v2/blob/master/app/views/layouts/global.html.erb#L47)
+[jdr-v3](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb#L3)
+[sap-v3](https://github.com/katalyst/sap-v3/blob/master/app/views/layouts/sap.html.erb#L20)
+[wom-v3](https://github.com/katalyst/wom-v3/blob/master/app/views/layouts/application.html.erb#L12)
