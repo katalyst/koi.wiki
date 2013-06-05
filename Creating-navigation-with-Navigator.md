@@ -115,18 +115,18 @@ It's useful for decorating `<li>` tags based on highlight, as seen in [this exam
 
 The full list of projects using `Navigator` as at June 2013 is:
 
-[ait-v2](https://github.com/katalyst/ait-v2/blob/master/app/views/layouts/_header_menu.html.erb#L98)
+* [ait-v2](https://github.com/katalyst/ait-v2/blob/master/app/views/layouts/_header_menu.html.erb#L98)
 
-[bio-v2](https://github.com/katalyst/bio-v2/blob/master/app/views/layouts/bioinnovation.html.erb#L96)
+* [bio-v2](https://github.com/katalyst/bio-v2/blob/master/app/views/layouts/bioinnovation.html.erb#L96)
 
-[bsa-v3](https://github.com/katalyst/bsa-v3/blob/master/app/views/layouts/shared.html.erb#L13)
+* [bsa-v3](https://github.com/katalyst/bsa-v3/blob/master/app/views/layouts/shared.html.erb#L13)
 
-[chs-v2](https://github.com/katalyst/chs-v2/blob/master/app/views/layouts/_header.html.erb#L8)
+* [chs-v2](https://github.com/katalyst/chs-v2/blob/master/app/views/layouts/_header.html.erb#L8)
 
-[gro-v2](https://github.com/katalyst/gro-v2/blob/master/app/views/layouts/global.html.erb#L47)
+* [gro-v2](https://github.com/katalyst/gro-v2/blob/master/app/views/layouts/global.html.erb#L47)
 
-[jdr-v3](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb#L3)
+* [jdr-v3](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb#L3)
 
-[sap-v3](https://github.com/katalyst/sap-v3/blob/master/app/views/layouts/sap.html.erb#L20)
+* [sap-v3](https://github.com/katalyst/sap-v3/blob/master/app/views/layouts/sap.html.erb#L20)
 
-[wom-v3](https://github.com/katalyst/wom-v3/blob/master/app/views/layouts/application.html.erb#L12)
+* [wom-v3](https://github.com/katalyst/wom-v3/blob/master/app/views/layouts/application.html.erb#L12)
