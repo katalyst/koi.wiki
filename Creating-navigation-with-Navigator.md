@@ -80,15 +80,15 @@ Note that it doesn't have to be `on`, but can be any query method defined in `Na
 
 Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb):
 
-  <% first, second = breadcrumbs %>
-
-  <ul class="menu unmarked-list span-65px">
-
-    <% first.children.each do |nav| %>
-      <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
-    <% end %>
-  </ul>
-
+    <% first, second = breadcrumbs %>
+    
+    <ul class="menu unmarked-list span-65px">
+    
+      <% first.children.each do |nav| %>
+        <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
+      <% end %>
+    </ul>
+    
     <% if second %>
       <% second.children.take(12).each_slice(6) do |slice| %>
   
@@ -104,3 +104,12 @@ Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master
 ## Examples
 
 The full list of projects using `Navigator` as at June 2013 is:
+
+ait-v2
+bio-v2
+bsa-v3
+chs-v2
+ctb-v2
+gro-v2
+jdr-v3
+sap-v3
