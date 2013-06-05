@@ -48,13 +48,59 @@ The relevant view methods belong in Koi's [navigation_helper.rb](https://github.
 
 The `breadcrumb` method returns the maximally highlighted `Navigator` in the tree. This is our current position in the sitemap.
 
-The `breadcrumbs` method 
+The `breadcrumbs` method returns an array of `Navigators` representing the path leading up to the current `breadcrumb`, starting with the (closest visible) root.
 
+The `nav` method can return any `Navigator` by `NavItem` `id` or `key`. Will also wrap a `NavItem` object in a `Navigator`.
 
-Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb).
+From any one of these starting points, the navigation methods can be used to "walk" around the tree. From there, the helper methods `link_to` and `content_tag` can be used to render individual `Navigators`.
 
+The `link_to` method is the same as the Rails default, except title and url are provided by the `Navigator`:
+
+    <%= nav.link_to class: 'foo' %>
+    <!-- equivalent to: -->
+    <%= link_to nav.title, nav.url, class: 'foo' %>
+
+We can also define conditional options based on e.g. whether the `Navigator` is highlighted. Any `Hash` passed to `link_to` where the property name ends in either `?` or `!` can be used. For example:
+
+* If we have `on?: { class: 'bar' }` and `nav.on?` returns `true`, the default class is appended with 'bar'.
+
+* If we have `on!: { class: 'bar' }` and `nav.on?` returns `true`, the default class is replaced with 'bar'.
+
+In HTML:
+
+    <%= nav.link_to class: 'foo', on?: { class: 'bar' } %>
+    <!-- if nav.on? -->
+    <%= link_to nav.title, nav.url, class: 'foo bar' %>
+
+    <%= nav.link_to class: 'foo', on!: { class: 'bar' } %>
+    <!-- if nav.on? -->
+    <%= link_to nav.title, nav.url, class: 'bar' %>
+
+Note that it doesn't have to be `on`, but can be any query method defined in `Navigator`, like `is_mobile?`, `is_hidden?`, etc.
+
+Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb):
+
+  <% first, second = breadcrumbs %>
+
+  <ul class="menu unmarked-list span-65px">
+
+    <% first.children.each do |nav| %>
+      <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
+    <% end %>
+  </ul>
+
+    <% if second %>
+      <% second.children.take(12).each_slice(6) do |slice| %>
+  
+        <ul class="menu unmarked-list span-100px">
+          <% slice.each do |nav| %>
+            <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
+          <% end %>
+        </ul>
+  
+      <% end %>
+    <% end %>
 
 ## Examples
 
 The full list of projects using `Navigator` as at June 2013 is:
-
