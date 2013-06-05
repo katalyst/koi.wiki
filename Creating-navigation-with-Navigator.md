@@ -44,3 +44,17 @@ Also note that ancestors are returned root first, with `visible_ancestors_and_se
 
 ## View building
 
+The relevant view methods belong in Koi's [navigation_helper.rb](https://github.com/katalyst/koi/blob/feature/v1.0.0/navitex/app/helpers/koi/navigation_helper.rb).
+
+The `breadcrumb` method returns the maximally highlighted `Navigator` in the tree. This is our current position in the sitemap.
+
+The `breadcrumbs` method 
+
+
+Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb).
+
+
+## Examples
+
+The full list of projects using `Navigator` as at June 2013 is:
+
