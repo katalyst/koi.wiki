@@ -31,12 +31,6 @@ Copy the database.yml sample:
 Make sure the `config/database.yml` is good-to-go, and create the database:
 
 ```bash
-> bundle exec rake db:create
-```
-
-Setup the database:
-
-```bash
 > rake db:setup
 ```
 
