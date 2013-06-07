@@ -28,6 +28,20 @@ Copy the database.yml sample:
 > cp config/database.yml.sample config/database.yml
 ```
 
+If there is no config/database.yml.sample, you can use this template:
+
+```yml
+development:
+  adapter: mysql2
+  encoding: utf8
+  reconnect: false
+  host: localhost
+  database: [project name]_development
+  pool: 5
+  username: root
+  password: katalyst
+```
+
 Make sure the `config/database.yml` is good-to-go, and create the database:
 
 ```bash
