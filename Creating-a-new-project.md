@@ -61,6 +61,8 @@ Bring the database up-to-date:
 ...
 ```
 
+Load in Ornament by following the instructions over at the [Ornament page](https://github.com/ketchup/ornament).
+
 Start the server by either running Webrick:
 
 ```bash
