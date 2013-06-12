@@ -23,19 +23,19 @@ Using ~/.rvm/gems/ruby-1.9.2-p290 with gemset koi-gem
 Install your project's gems:
 
 ```bash
-> bundle install
+> bundle
 ```
 
 Make sure the `config/database.yml` is good-to-go, and create the database:
 
 ```bash
-> bundle exec rake db:create
+> rake db:create
 ```
 
 Import the migrations from `koi`:
 
 ```bash
-> bundle exec rake koi:install:migrations
+> rake koi:install:migrations
 
 Copied migration 20120622021833_create_nav_items.koi.rb from koi
 Copied migration 20120622021834_create_pages.koi.rb from koi
@@ -46,7 +46,7 @@ Copied migration 20120622021835_create_assets.koi.rb from koi
 Bring the database up-to-date:
 
 ```bash
-> bundle exec rake migrate
+> rake db:migrate
 
 ==  CreateNavItems: migrating =================================================
 -- create_table(:nav_items)
