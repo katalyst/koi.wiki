@@ -60,9 +60,11 @@ From any one of these starting points, the navigation methods can be used to "wa
 
 The `link_to` method is the same as the Rails default, except title and url are provided by the `Navigator`:
 
-    <%= nav.link_to class: 'foo' %>
-    <!-- equivalent to: -->
-    <%= link_to nav.title, nav.url, class: 'foo' %>
+```html+erb
+<%= nav.link_to class: 'foo' %>
+<!-- equivalent to: -->
+<%= link_to nav.title, nav.url, class: 'foo' %>
+```
 
 We can also define conditional options based on e.g. whether the `Navigator` is highlighted. Any `Hash` passed to `link_to` where the property name ends in either `?` or `!` can be used. For example:
 
@@ -72,38 +74,42 @@ We can also define conditional options based on e.g. whether the `Navigator` is 
 
 In HTML:
 
-    <%= nav.link_to class: 'foo', on?: { class: 'bar' } %>
-    <!-- if nav.on? -->
-    <%= link_to nav.title, nav.url, class: 'foo bar' %>
+```html+erb
+<%= nav.link_to class: 'foo', on?: { class: 'bar' } %>
+<!-- if nav.on? -->
+<%= link_to nav.title, nav.url, class: 'foo bar' %>
 
-    <%= nav.link_to class: 'foo', on!: { class: 'bar' } %>
-    <!-- if nav.on? -->
-    <%= link_to nav.title, nav.url, class: 'bar' %>
+<%= nav.link_to class: 'foo', on!: { class: 'bar' } %>
+<!-- if nav.on? -->
+<%= link_to nav.title, nav.url, class: 'bar' %>
+```
 
 Note that it doesn't have to be `on`, but can be any query method defined in `Navigator`, like `is_mobile?`, `is_hidden?`, etc.
 
 Here's an example from [`jdr-v3`](https://github.com/katalyst/jdr-v3/blob/master/app/views/layouts/_menu.html.erb):
 
-    <% first, second = breadcrumbs %>
-    
-    <ul class="menu unmarked-list span-65px">
-    
-      <% first.children.each do |nav| %>
+```html+erb
+<% first, second = breadcrumbs %>
+
+<ul class="menu unmarked-list span-65px">
+
+  <% first.children.each do |nav| %>
+    <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
+  <% end %>
+</ul>
+
+<% if second %>
+  <% second.children.take(12).each_slice(6) do |slice| %>
+
+    <ul class="menu unmarked-list span-100px">
+      <% slice.each do |nav| %>
         <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
       <% end %>
     </ul>
-    
-    <% if second %>
-      <% second.children.take(12).each_slice(6) do |slice| %>
-  
-        <ul class="menu unmarked-list span-100px">
-          <% slice.each do |nav| %>
-            <li><%= nav.link_to class: "color-grey", on!: { class: "color-white" } %></li>
-          <% end %>
-        </ul>
-  
-      <% end %>
-    <% end %>
+
+  <% end %>
+<% end %>
+```
 
 ### ContentTag
 
