@@ -18,6 +18,8 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 [[Has]]
 
-## Koi Sample Application - Good point of reference
+## Koi Sample Application
+
+This is a good point of reference for those starting out with Koi:
 
 [Koi Sample Application](https://github.com/katalyst/koi/tree/master/test/dummy)
