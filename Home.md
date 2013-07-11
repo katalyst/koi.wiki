@@ -17,3 +17,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 [[Adding pagination]]
 
 [[Has]]
+
+## Koi Sample Application - Good point of reference
+
+[Koi Sample Application](https://github.com/katalyst/koi/tree/master/test/dummy)
