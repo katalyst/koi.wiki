@@ -1,7 +1,8 @@
 Create new project with the `koi` template:
 
 ```bash
-> rails _3.2.14_ new project-name -d mysql -m https://raw.github.com/katalyst/koi/v1.0.0/lib/templates/application/app.rb
+gem install rails -v 3.2.16
+rails _3.2.16_ new my_app -d mysql -m https://raw.github.com/katalyst/koi/v1.1.0/lib/templates/application/app.rb
 ```
 
 If you get an SSL error you may need to download the .rb file and reference the local file eg:
