@@ -6,7 +6,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 [[Joining an existing project]]
 
-[[Creating a new project]]
+[Creating a new project](https://github.com/katalyst/koi/blob/master/README.md)
 
 ## Working with a Koi project
 
