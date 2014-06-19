@@ -32,3 +32,12 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 This is a good point of reference for those starting out with Koi:
 
 [Koi Sample Application](https://github.com/katalyst/koi/tree/master/test/dummy)
+
+## SublimeText Snippets
+
+1. Click on Sublime Text menu > Preferences > Browse packages
+1. Open the user folder
+1. Crate a new folder and call it Koi
+1. Extract contents of repo to this new folder
+
+[Snippets package at Github] (https://github.com/dbaines/sublime-koi-snippets)
