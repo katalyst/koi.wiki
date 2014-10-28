@@ -8,6 +8,8 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 [Creating a new project](https://github.com/katalyst/koi/blob/master/README.md)
 
+[[Deploying Koi v2 to EngineYard]]
+
 ## Working with a Koi project
 
 [[Creating nested resources]]
