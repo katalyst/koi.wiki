@@ -28,3 +28,10 @@ KGIO will not (and according to the developer will never) compile on windows. It
 As it's specifically for unix, there is no "fix" for this without using a different webserver. 
 Open up the `gemfile` and change unicorn to thin:  
 `gem 'thin'`  
+
+### TZInfo::DataSourceNotFound
+
+If you get this error during bundle, you just need an extra gem added to your gemfile:
+`gem 'tzinfo-data'`
+
+[Source](https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors)
