@@ -13,7 +13,7 @@ Unfortunately there's no stand-alone CMake executable and as far as I can tell t
 
 ### Puma
 
-If puma fails to compile when `bundle`ing, it's probably because it can't find ssh.  
+If puma fails to compile when `bundle`ing, it's probably because it can't find ssl.  
 
 To fix, install openssl and then compile the gem specifically:  
 `gem install puma -- with-opt-dir=c:\openssl`  
