@@ -31,7 +31,7 @@ Open up the `gemfile` and change unicorn to thin:
 
 ### TZInfo::DataSourceNotFound
 
-If you get this error during bundle, you just need an extra gem added to your gemfile:
+If you get this error during bundle, you just need an extra gem added to your gemfile:  
 `gem 'tzinfo-data'`
 
 [Source](https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors)
