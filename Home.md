@@ -20,6 +20,8 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 [[Has]]
 
+[[Running Koi projects on Windows]]
+
 ## Generator Usage
 
 [Admin Controller](https://github.com/katalyst/koi/blob/master/lib/generators/koi/admin_controller/USAGE)
