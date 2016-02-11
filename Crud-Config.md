@@ -105,3 +105,21 @@ crud.config do
   end
 end
 ```
+
+### Dashboard Overviews
+
+You can push data to the Koi dashboard by defining overviews in the model:
+
+```
+crud.config do
+  config :admin do
+    overviews [{
+      span:    :created_at
+      name:    'Total Super Heroes Created',
+      period:  :all_time,
+      prefix:  "$",
+      postfix: "%"
+    }]
+  end
+end
+```
