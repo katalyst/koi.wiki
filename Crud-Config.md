@@ -56,12 +56,35 @@ crud.config do
 end
 ```
 
+### Actions
+
+You can enable/disable various actions such as being able to create or edit:
+
+```
+crud.config do
+  config :admin do
+    actions only: [:show, :edit, :new, :destroy, :index]
+  end
+end
+```
+
 ### CSV Exports
 
 ```
 crud.config do
   config :admin do
     exportable true
+  end
+end
+```
+
+You can hide or show fields for CSV exports:
+
+```
+crud.config do
+  config :admin do
+    exportable true
+    csv except: [:title]
   end
 end
 ```
