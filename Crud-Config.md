@@ -1,0 +1,33 @@
+Fields in Koi can be configured in crud.config on the model:
+
+```
+crud.config do
+  fields gender:  { type: :select, data: SuperHero::Gender }
+end
+```
+
+This sets the "gender" field to a select and defines the dataset for the select menu.  
+
+The list of field types are:
+* `:basic_file`
+* `:belongs_to`
+* `:boolean`
+* `:check_boxes`
+* `:check_boxes_horizontal`
+* `:date`
+* `:datetime`
+* `:file`
+* `:hidden`
+* `:image`
+* `:inline`
+* `:multiselect_association`
+* `:nested`
+* `:nice_tags`
+* `:radio`
+* `:radio_horizontal`
+* `:readonly`
+* `:rich_text`
+* `:select`
+* `:string`
+* `:tags`
+* `:uploader`
