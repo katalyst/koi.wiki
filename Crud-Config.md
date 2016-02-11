@@ -43,3 +43,20 @@ crud.config do
   end
 end
 ```
+
+### Charts
+
+```
+crud.config do
+  config :admin do
+    charts [{
+      span:      :created_at,
+      field:     :id,
+      strategy:  :count,
+      colour:    "#f60",
+      name:      "News Items Created",
+      renderer:  "bar"
+    }]
+  end
+end
+```
