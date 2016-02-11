@@ -1,3 +1,5 @@
+### Field types
+
 Fields in Koi can be configured in crud.config on the model:
 
 ```
@@ -31,3 +33,13 @@ The list of field types are:
 * `:string`
 * `:tags`
 * `:uploader`
+
+### CSV Exports
+
+```
+crud.config do
+  config :admin do
+    exportable true
+  end
+end
+```
