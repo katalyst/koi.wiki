@@ -4,7 +4,7 @@ Fields in Koi can be configured in crud.config on the model:
 
 ```
 crud.config do
-  fields gender:  { type: :select, data: SuperHero::Gender }
+  fields gender: { type: :select, data: SuperHero::Gender }
 end
 ```
 
@@ -33,6 +33,28 @@ The list of field types are:
 * `:string`
 * `:tags`
 * `:uploader`
+
+You can set the size of a field by passing in `size`:
+
+```
+crud.config do
+  fields gender: { size: "small" }
+end
+```
+
+The available sizes are:
+* "x-small"
+* "small"
+* "medium" (the default)
+* "large"
+
+You can also implement show.js by passing in data attributes in `wrapper_data`:
+
+```
+crud.config do
+  fields gender: { wrapper_data: { show: "super_hero_is_alive" } }
+end
+```
 
 ### CSV Exports
 
