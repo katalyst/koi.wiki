@@ -94,6 +94,7 @@ end
 ```
 crud.config do
   config :admin do
+    reportable true
     charts [{
       span:      :created_at,
       field:     :id,
