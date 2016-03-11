@@ -35,3 +35,8 @@ If you get this error during bundle, you just need an extra gem added to your ge
 `gem 'tzinfo-data'`
 
 [Source](https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors)
+
+### MySQL2 0.3.13
+
+0.3.13 specifically fails to build natively on windows. 
+Upgrading to 0.3.20 works fine by going `bundle update mysql2`
