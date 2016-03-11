@@ -40,3 +40,7 @@ If you get this error during bundle, you just need an extra gem added to your ge
 
 0.3.13 specifically fails to build natively on windows.  
 Upgrading to 0.3.20 works fine by going `bundle update mysql2`
+
+### Gems that straight up don't work with windows
+
+* zeus
