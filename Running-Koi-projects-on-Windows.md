@@ -41,6 +41,12 @@ If you get this error during bundle, you just need an extra gem added to your ge
 0.3.13 specifically fails to build natively on windows.  
 Upgrading to 0.3.20 works fine by going `bundle update mysql2`
 
+### Failed to load bcrypt_ext
+
+This is likely due to an old version of devise using an old version of bcrypt-ruby.   
+I was able to solve it by going to C:\RailsInstaller\DevKit and running:
+`gem install devise -v 3.1.1 --platform=ruby`
+
 ### Gems that straight up don't work with windows
 
 * zeus
