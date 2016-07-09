@@ -32,6 +32,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 * [Sample Application](https://github.com/katalyst/koi/tree/master/test/dummy)
 * [[Deploying Koi v2 to EngineYard]]  
 * [[Running Koi projects on Windows]]  
+* [[Low level rails caching]] 
 
 ### Legacy
 
