@@ -20,6 +20,8 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 * [[Creating nested resources]]
 * [[Has]]  
 * [[Editing Help Section in Admin Sidebar]]
+* [[Orderable Associations Guide]]
+* [[Redirecting Page Deletes to Sitemap]] 
 
 ### Workflow
 
