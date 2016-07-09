@@ -91,7 +91,21 @@ That's a nice looking form.
 
 ### Generate koi:controller with --skip-model
 
+Our back-end is looking great but now we need a front-end. We can generate the views and the routes using `koi:controller`. Make sure you pass in `--skip-model` otherwise the model file may get overwritten!
+
+```
+rails g koi:controller blog_post title:string image_upload_id:integer image_upload_crop:string short_description:text description:text active:boolean --skip-model
+```
+
+You'll notice this now generates our views and our front-end route!
+
 ### Clean the generated route
+
+This is optional, unlike last time we don't necessarily have to change the route, but for the example I will. I want to be able to access blog_posts via /blog, which we can do by setting the path of the route:
+
+```
+resources :blog_posts, path: 'blog' 
+```
 
 ### Modify the generated views as required  
 
