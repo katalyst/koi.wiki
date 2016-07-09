@@ -101,12 +101,34 @@ You'll notice this now generates our views and our front-end route!
 
 ### Clean the generated route
 
-This is optional, unlike last time we don't necessarily have to change the route, but for the example I will. I want to be able to access blog_posts via /blog, which we can do by setting the path of the route:
+We'll lock the front-end out of the edit and new routes by explicitly stating what the user can access. 
+I also want to be able to access blog_posts via /blog, which we can do by setting the path of the route:
 
 ```
-resources :blog_posts, path: 'blog' 
+resources :blog_posts, path: 'blog', only: [:index, :show] 
 ```
 
 ### Modify the generated views as required  
 
+Since we've explicitly said what routes the user can access in our routes, we need to delete some of the files that were generated. Go ahead and delete these files:
+
+```
+views/blog_posts/_form.html.erb
+views/blog_posts/edit.html.erb
+views/blog_posts/show.html.erb
+```
+
+You'll need to go in to the remaining `index.html.erb` and `show.html.erb` and remove any links to those routes. 
+
 ### Add the new module to the koi menu
+
+Finally we need to add the module to the koi menu. Open up `koi.rb` and add it to the list of modules:
+
+```
+Koi::Menu.items = {
+  "Modules" => {
+    "Blog" => "/admin/blog_posts",
+    "My Example Module" => "/admin/my_example_module"
+  }
+}
+```
