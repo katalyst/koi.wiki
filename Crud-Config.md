@@ -34,6 +34,8 @@ The list of field types are:
 * `:tags`
 * `:uploader`
 
+### Sizing 
+
 You can set the size of a field by passing in `size`:
 
 ```
@@ -47,6 +49,8 @@ The available sizes are:
 * "small"
 * "medium" (the default)
 * "large"
+
+### Dynamic Display  
 
 You can also implement show.js by passing in data attributes in `wrapper_data`:
 
