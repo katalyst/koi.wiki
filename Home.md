@@ -16,6 +16,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 
 ### Guides
 
+* [[Configuring Koi]] (`koi.rb`)
 * [[Crud Config]]
 * [[Creating nested resources]]
 * [[Has]]  
