@@ -1,6 +1,7 @@
-## Welcome to Koi
+## Koi Technical Documentation
 
-Thank you for choosing Koi, the CMS for content enthusiasts.
+Thank you for choosing Koi, the CMS for content enthusiasts. 
+This is the technical documentation for developers. 
 
 ### Getting Started
 
