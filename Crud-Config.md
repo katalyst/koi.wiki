@@ -118,6 +118,7 @@ You can push data to the Koi dashboard by defining overviews in the model:
 ```
 crud.config do
   config :admin do
+    reportable true
     overviews [{
       span:    :created_at
       name:    'Total Super Heroes Created',
