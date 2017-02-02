@@ -40,3 +40,6 @@ This is the technical documentation for developers.
 
 * [[Creating navigation with Navigator]]
 
+### Upgrade
+
+* [[Product Design]]
