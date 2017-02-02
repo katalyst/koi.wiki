@@ -40,6 +40,6 @@ This is the technical documentation for developers.
 
 * [[Creating navigation with Navigator]]
 
-### [[KOI V3]]
+### KOI V3
 
 * [[KOI Product Design]]
