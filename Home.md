@@ -42,4 +42,4 @@ This is the technical documentation for developers.
 
 ### KOI V3
 
-* [[KOI Product Design]]
+[[KOI Product Design]]
