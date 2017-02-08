@@ -3,8 +3,8 @@
 
 ### Agenda
 
-- Share Koi ideas from the team
 - Discuss a system to manage
+- Share Koi ideas from the team
 
 ### Attendees
 
@@ -12,15 +12,22 @@ JS, DB, PV, BP
 
 ### Minutes
 
+#### Github as system to manage Koi
+
+Everyone: General general support for using Github. 
+
+PV: We should create bugs as issues and ideally we should reference the bug issue against the pull request. 
+
+JS: We probably also need a format for shorter feature proposals rather then a full RFC. 
+
+JS: We should also have another tag type for 'Best practice'. 
+
 #### Ideas
 
-JS: Show us what you got!
+DB + BP: presented list of ideas
 
-BP: I didn't get much time but here's the main ones.  
-Idea 1  
-Idea 2  
-Idea 3  
+JS: agreed to add them into GitHub as a first pass
 
-DB: awesome ideas
+#### Other
 
-PV: great work
+JS: Everyone should watch the project and actively engage in commenting on tickets. It's preferred to use an async way of working through tickets however meetings can still be called when it's useful to thrash something out. 
