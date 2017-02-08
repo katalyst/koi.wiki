@@ -4,7 +4,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 This is the technical documentation for developers. 
 
 ### Meeting notes
-* [[February]]
+* [[February|Meetings:-February]]
 
 ### Getting Started
 
