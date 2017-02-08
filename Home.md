@@ -3,6 +3,9 @@
 Thank you for choosing Koi, the CMS for content enthusiasts. 
 This is the technical documentation for developers. 
 
+### Meeting notes
+* [[February]]
+
 ### Getting Started
 
 * [Creating a new project](https://github.com/katalyst/koi/blob/master/README.md)  
