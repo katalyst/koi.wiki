@@ -1,6 +1,5 @@
 - Start Date: (fill me in with today's date, YYYY-MM-DD)
 - RFC PR: (leave this empty)
-- Ember Issue: (leave this empty)
 
 # Summary
 
@@ -21,8 +20,8 @@ defined here.
 
 # Drawbacks
 
-Why should we *not* do this? Please consider the impact on teaching Ember,
-on the integration of this feature with other existing and planned features,
+Why should we *not* do this? Please consider the impact of integration of 
+this feature with other existing and planned features,
 on the impact of the API churn on existing apps, etc.
 
 There are tradeoffs to choosing any path, please attempt to identify them here.
