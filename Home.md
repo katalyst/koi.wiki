@@ -53,4 +53,4 @@ This is the technical documentation for developers.
 
 If you wish to suggest a feature, create an issue and label it "RFC". 
 
-Detail your feature [with this template](https://github.com/katalyst/koi/wiki/RFC-Template). 
+Detail your feature [with this template](https://github.com/katalyst/koi/wiki/RFC-Template/_edit).
