@@ -59,4 +59,4 @@ Detail your feature [with this template](https://github.com/katalyst/koi/wiki/RF
 
 If you want to report a bug, please add the label 'Bug' and the version of Koi it's related to. 
 
-Detail your feature [with this template(https://github.com/katalyst/koi/wiki/Bug-Template/_edit)
+Detail your feature [with this template](https://github.com/katalyst/koi/wiki/Bug-Template/_edit)
