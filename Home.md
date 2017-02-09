@@ -51,6 +51,12 @@ This is the technical documentation for developers.
 
 ### Request for Comments (RFC)
 
-If you wish to suggest a feature, create an issue and label it "RFC". 
+If you wish to suggest a feature, create an issue and label it "RFC" and make sure you add the version of Koi it's related to (usually going to be Koi 3.0 tag. 
 
 Detail your feature [with this template](https://github.com/katalyst/koi/wiki/RFC-Template/_edit).
+
+### Bugs
+
+If you want to report a bug, please add the label 'Bug' and the version of Koi it's related to. 
+
+Detail your feature [with this template(https://github.com/katalyst/koi/wiki/Bug-Template/_edit)
