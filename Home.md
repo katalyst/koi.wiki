@@ -46,3 +46,11 @@ This is the technical documentation for developers.
 ### KOI V3
 
 * [[KOI Product Design]]
+
+## Contributing to Koi
+
+### Request for Comments (RFC)
+
+If you wish to suggest a feature, create an issue and label it "RFC". 
+
+Detail your feature [with this template](https://github.com/katalyst/koi/wiki/RFC-Template). 
