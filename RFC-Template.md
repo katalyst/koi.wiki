@@ -1,38 +1,39 @@
-- Start Date: (fill me in with today's date, YYYY-MM-DD)
+- Start Date: 2017-02-09
+- Owner: DB
 - RFC PR: (leave this empty)
 
 # Summary
 
-One paragraph explanation of the feature.
+*One paragraph explanation of the feature.*
 
 # Motivation
 
-Why are we doing this? What use cases does it support? What is the expected
-outcome?
+*Why are we doing this? What use cases does it support? What is the expected
+outcome?*
 
 # Detailed design
 
-This is the bulk of the RFC. Explain the design in enough detail for somebody
+*This is the bulk of the RFC. Explain the design in enough detail for somebody
 familiar with the framework to understand, and for somebody familiar with the
 implementation to implement. This should get into specifics and corner-cases,
 and include examples of how the feature is used. Any new terminology should be
-defined here.
+defined here.*
 
 # Drawbacks
 
-Why should we *not* do this? Please consider the impact of integration of 
-this feature with other existing and planned features,
-on the impact of the API churn on existing apps, etc.
+*Why should we not do this? Please consider the impact on teaching Ember,
+on the integration of this feature with other existing and planned features,
+on the impact of the API churn on existing apps, etc.*
 
-There are tradeoffs to choosing any path, please attempt to identify them here.
+*There are tradeoffs to choosing any path, please attempt to identify them here.*
 
 # Alternatives
 
-What other designs have been considered? What is the impact of not doing this?
+*What other designs have been considered? What is the impact of not doing this?*
 
-This section could also include prior art, that is, how other frameworks in the same domain have solved this problem.
+*This section could also include prior art, that is, how other frameworks in the same domain have solved this problem.*
 
 # Unresolved questions
 
-Optional, but suggested for first drafts. What parts of the design are still
-TBD?
+*Optional, but suggested for first drafts. What parts of the design are still
+TBD?*
