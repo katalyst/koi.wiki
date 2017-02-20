@@ -60,6 +60,18 @@ crud.config do
 end
 ```
 
+### Page titles
+
+Sometimes it doesn't make sense to use any field as a `to_s` which results in ugly titles like `Edit #<ApprenticeshipApplication:0x007f8edcc6fb20>`
+
+```
+crud.config do
+  config :admin do
+    form    title: { edit: "Edit Apprenticeship Application", show: "Apprenticeship Application" }
+  end
+end
+```
+
 ### Actions
 
 You can enable/disable various actions such as being able to create or edit:
