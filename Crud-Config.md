@@ -106,6 +106,7 @@ end
 crud.config do
   config :admin do
     per_page 10
+    page_list [10,50,80,100]
   end
 end
 ```
