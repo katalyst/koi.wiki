@@ -53,7 +53,7 @@ The list of field types are:
 * `:tags`
 * `:uploader`
 
-### Sizing 
+### Form Field Sizing 
 
 You can set the size of a field by passing in `size`:
 
@@ -69,7 +69,7 @@ The available sizes are:
 * "medium" (the default)
 * "large"
 
-### Dynamic Display  
+### Form Field Dynamic Display  
 
 You can also implement show.js by passing in data attributes in `wrapper_data`:
 
@@ -105,7 +105,7 @@ crud.config do
 end
 ```
 
-### Relations
+### Index Relations
 
 You can add links to nested relations in the index listing by using `relations`:
 
@@ -119,7 +119,7 @@ crud.config do
 end
 ```
 
-### Pagination
+### Index Pagination Options
 
 ```ruby
 crud.config do
@@ -163,7 +163,7 @@ crud.config do
 end
 ```
 
-### Charts
+### Collection Charts
 
 ```ruby
 crud.config do
