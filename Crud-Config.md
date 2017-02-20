@@ -1,7 +1,11 @@
 ### has_crud options
 
 ```ruby
-has_crud orderable: true, searchable: [:first_name, :last_name], settings: true, navigation: true, ajaxable: true
+has_crud orderable: true, 
+         searchable: [:first_name, :last_name], 
+         ajaxable: true,
+         settings: true, 
+         navigation: true  
 ```
 
 | option | description |  
