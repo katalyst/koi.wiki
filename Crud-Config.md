@@ -84,6 +84,20 @@ crud.config do
 end
 ```
 
+### Relations
+
+You can add links to nested relations in the index listing by using `relations`:
+
+```
+crud.config do
+  config :admin do
+    index fields: [:title, :active],
+          order: { created_at: :desc },
+          relations: [:vehicles]
+  end
+end
+```
+
 ### CSV Exports
 
 ```
