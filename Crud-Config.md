@@ -1,4 +1,19 @@
-### Field types
+### has_crud options
+
+```ruby
+has_crud orderable: true, searchable: [:first_name, :last_name], settings: true, navigation: true, ajaxable: true
+```
+
+| option | description |  
+|--------|-------------|
+| orderable | Allows index listing of records to be orderable. Requires `ordinal` field. |
+| searchable | Exposes a search field on index listing page |
+| ajaxable | Enables ajax on search form, returning results on every keyup |
+| settings | Allows settings to be stored against the collection | 
+| navigation | Allows records to be added via the sitemap interface |
+
+
+### Custom field types
 
 Fields in Koi can be configured in crud.config on the model:
 
