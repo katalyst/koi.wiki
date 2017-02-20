@@ -2,7 +2,7 @@
 
 Fields in Koi can be configured in crud.config on the model:
 
-```
+```ruby
 crud.config do
   fields gender: { type: :select, data: SuperHero::Gender }
 end
@@ -38,7 +38,7 @@ The list of field types are:
 
 You can set the size of a field by passing in `size`:
 
-```
+```ruby
 crud.config do
   fields gender: { size: "small" }
 end
@@ -54,7 +54,7 @@ The available sizes are:
 
 You can also implement show.js by passing in data attributes in `wrapper_data`:
 
-```
+```ruby
 crud.config do
   fields gender: { wrapper_data: { show: "super_hero_is_alive" } }
 end
@@ -64,10 +64,12 @@ end
 
 Sometimes it doesn't make sense to use any field as a `to_s` which results in ugly titles like `Edit #<ApprenticeshipApplication:0x007f8edcc6fb20>`
 
-```
+```ruby
 crud.config do
   config :admin do
-    form    title: { edit: "Edit Apprenticeship Application", show: "Apprenticeship Application" }
+    title show: "Apprenticeship Application"
+    index title: "All Apprenticeship Applications"
+    form  title: { edit: "Edit Apprenticeship Application", new: "New Apprenticeship Application" }
   end
 end
 ```
@@ -76,7 +78,7 @@ end
 
 You can enable/disable various actions such as being able to create or edit:
 
-```
+```ruby
 crud.config do
   config :admin do
     actions only: [:show, :edit, :new, :destroy, :index]
@@ -88,7 +90,7 @@ end
 
 You can add links to nested relations in the index listing by using `relations`:
 
-```
+```ruby
 crud.config do
   config :admin do
     index fields: [:title, :active],
@@ -98,9 +100,21 @@ crud.config do
 end
 ```
 
+### Pagination
+
+```ruby
+crud.config do
+  config :admin do
+    per_page 10
+  end
+end
+```
+
 ### CSV Exports
 
-```
+Enable the CSV export button by setting exportable to true:
+
+```ruby
 crud.config do
   config :admin do
     exportable true
@@ -110,7 +124,7 @@ end
 
 You can hide or show fields for CSV exports:
 
-```
+```ruby
 crud.config do
   config :admin do
     exportable true
@@ -119,9 +133,19 @@ crud.config do
 end
 ```
 
+Update the CSV download button if needed:
+
+```ruby
+crud.config do
+  config :admin do
+    csv title: "Custom CSV button label"
+  end
+end
+```
+
 ### Charts
 
-```
+```ruby
 crud.config do
   config :admin do
     reportable true
@@ -141,7 +165,7 @@ end
 
 You can push data to the Koi dashboard by defining overviews in the model:
 
-```
+```ruby
 crud.config do
   config :admin do
     reportable true
