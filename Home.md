@@ -28,6 +28,7 @@ This is the technical documentation for developers.
 * [[Editing Help Section in Admin Sidebar]]
 * [[Orderable Associations Guide]]
 * [[Redirecting Page Deletes to Sitemap]] 
+* [[Theming Koi]] (as of 2.3.0)
 
 ### Workflow
 
