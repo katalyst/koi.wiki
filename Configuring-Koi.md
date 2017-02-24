@@ -19,6 +19,28 @@ Koi::Menu.items = {
 }
 ```
 
+### Priority Menu
+
+*as of 2.3.0*
+
+Create priority links at the top of the screen.  
+If `icon` is defined the link will appear as an icon, otherwise it will appear as a text link.  
+
+```
+Koi::PriorityMenu.items = [
+  {
+    label: "View website",
+    url: "/",
+    icon: "planet_filled",
+    icon_opts: { fill: "#2ECC71" }
+  },
+  {
+    label: "Super Heroes",
+    url: "/admin/super_heroes"
+  }
+]
+```
+
 ### Asset Manager
 
 Asset manager has some global settings under `Koi::KoiAsset` or you can modify the document/image settings specifically with either `Koi::KoiAsset::Document` and `Koi::KoiAsset::Image``:
