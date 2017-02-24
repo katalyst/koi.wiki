@@ -4,6 +4,7 @@ Thank you for choosing Koi, the CMS for content enthusiasts.
 This is the technical documentation for developers. 
 
 ### Meeting notes
+
 * [[February|Meetings:-February]]
 
 ### Getting Started
@@ -48,6 +49,8 @@ This is the technical documentation for developers.
 * [[KOI Product Design]]
 
 ## Contributing to Koi
+
+* [[Creating a release]]
 
 ### Request for Comments (RFC)
 
