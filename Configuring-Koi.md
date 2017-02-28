@@ -7,7 +7,7 @@ Editing this file will push these configuration settings to koi after a server r
 
 You can populate the menu with custom links and links to your modules like so:
 
-```
+```ruby
 Koi::Menu.items = {
   "Modules" => {
     "Module 1" => "/admin/module_1",
@@ -19,6 +19,18 @@ Koi::Menu.items = {
 }
 ```
 
+The menu filter can be turned off with:
+
+```ruby
+Koi::Menu.filterable = false
+```
+
+The default behaviour of the filter is to search for both the text in the menu item as well as the URL. You can limit it to just the text by using this configuration option:
+
+```ruby
+Koi::Menu.filter_urls = false
+```
+
 ### Priority Menu
 
 *as of 2.3.0*
@@ -26,7 +38,7 @@ Koi::Menu.items = {
 Create priority links at the top of the screen.  
 If `icon` is defined the link will appear as an icon, otherwise it will appear as a text link.  
 
-```
+```ruby
 Koi::PriorityMenu.items = [
   {
     label: "View website",
@@ -45,7 +57,7 @@ Koi::PriorityMenu.items = [
 
 Asset manager has some global settings under `Koi::KoiAsset` or you can modify the document/image settings specifically with either `Koi::KoiAsset::Document` and `Koi::KoiAsset::Image``:
 
-```
+```ruby
 Koi::KoiAsset.unkown_image = 'koi/application/icon-file-unknown.png'
 Koi::KoiAsset.size_limit = 5.megabytes
 
@@ -70,7 +82,7 @@ You can turn off toggles entirely by using `Koi::Sitemap.toggles`.
 You can specify which nodes are open by default by creating an array of NavItem ids.  
 You can make it so that the toggles only open one at a time by using `Koi::Sitemap.one_only`.  
 
-```
+```ruby
 Koi::Sitemap.toggles = true
 Koi::Sitemap.default_visible = [2,3]
 Koi::Sitemap.one_only = false
@@ -83,7 +95,7 @@ By default it's 60 minutes.
 
 Or you can disable caching entirely. 
 
-```
+```ruby
 Koi::Caching.enabled = false
 Koi::Caching.expires_in = 5.minutes
 ```
