@@ -29,5 +29,5 @@ You can change the group that the setting appears in by specifying the group:
 Site Settings doesn't have an as-nice method for generating settings but you can add them by using this code in your view:
 
 ```ruby
-Translation.find_by_key('site.your_setting_name').try(:value)
+<%= Translation.find_by_key('site.your_setting_name').try(:value) -%>
 ```
