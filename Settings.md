@@ -31,3 +31,10 @@ Site Settings doesn't have an as-nice method for generating settings but you can
 ```ruby
 <%= Translation.find_by_key('site.your_setting_name').try(:value) -%>
 ```
+
+## SEO Settings
+
+SEO settings will be exposed in your application as `seo("setting_name")`.
+
+Here is an example of implementing SEO settings on the front-end:
+[app/layouts/_seo.html.erb](https://github.com/katalyst/ornament/blob/master/lib/generators/ornament/templates/app/views/layouts/_seo.html.erb)
