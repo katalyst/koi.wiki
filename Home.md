@@ -33,7 +33,7 @@ This is the technical documentation for developers.
 
 ### Workflow
 
-* [SublimeText Snippets] (https://github.com/dbaines/sublime-koi-snippets)
+* [SublimeText Snippets](https://github.com/dbaines/sublime-koi-snippets)
 
 ### Technical Help
 
