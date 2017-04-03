@@ -23,6 +23,7 @@ This is the technical documentation for developers.
 
 * [[Configuring Koi]] (`koi.rb`)
 * [[Crud Config]]
+* [[Settings]]
 * [[Creating nested resources]]
 * [[Has]]  
 * [[Editing Help Section in Admin Sidebar]]
