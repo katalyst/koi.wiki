@@ -119,12 +119,13 @@ crud.config do
 end
 ```
 
-### Index Pagination Options
+### Pagination Options
 
 ```ruby
 crud.config do
+  per_page 10 # Affects front-end 
   config :admin do
-    per_page 10
+    per_page 20 # Affects back-end
     page_list [10,50,80,100]
   end
 end
