@@ -200,3 +200,15 @@ crud.config do
   end
 end
 ```
+
+### Inline Fields 
+
+As of 2.3.7 you can customise how inline fields are rendered in the `show` partial by providing a `inline_show_label` method:
+
+```ruby
+def inline_show_label
+  "#{product_category}: #{title}"
+end
+```
+
+If there is no `inline_show_label` method, it will fallback to `inline_titleize` which will fallback again to `to_s`. 
