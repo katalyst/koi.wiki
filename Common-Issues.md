@@ -1,4 +1,4 @@
-### :Bignum or :Fixednum issues while generating devise
+### :Bignum or :Fixednum deprecation issues while generating devise preventing migrations
 
 This is caused by your system ruby being set to 2.4.0 or higher and the Koi you're generating requiring 2.2.  
 Create a `.ruby-version` file with the contents of `2.2.2` and try generating again to resolve this issue.  
