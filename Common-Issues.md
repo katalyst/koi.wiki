@@ -1,0 +1,5 @@
+### :Bignum or :Fixednum issues while generating devise
+
+This is caused by your system ruby being set to 2.4.0 or higher and the Koi you're generating requiring 2.2.  
+Create a `.ruby-version` file with the contents of `2.2.2` and try generating again to resolve this issue.  
+You can remove this file after generating or move it in to a top-level projects folder to avoid the issue in the future. 
