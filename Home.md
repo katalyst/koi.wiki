@@ -10,6 +10,7 @@ This is the technical documentation for developers.
 ### Getting Started
 
 * [Creating a new project](https://github.com/katalyst/koi/blob/master/README.md)  
+* [[Common Issues]]
 * [[Joining an existing project]]  
 * [[Creating your first module]]
 
