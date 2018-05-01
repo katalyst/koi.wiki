@@ -64,6 +64,26 @@ class Category < ActiveRecord::Base
 end
 ```
 
+**NOTE:** The relations field only works to one level deep, so if resources are nested more deeply, it may be necessary to add some additional routing.
+
+```ruby
+resources :categories do
+  resources :products, only: [:index, :sort] do
+    collection { put 'sort' }
+  end
+end
+resources :products, except: [:index] do
+  resources :variants
+end
+```
+Since the target of the `Back` button from the products is automatically generated, it may also require an additional route *before* these blocks which redirects back to the upper root instead, e.g.
+
+```ruby
+# inside namespace :admin
+route '/products', to: redirect('/admin/categories')
+```
+Deeply nested resources should be avoided where possible; consider using the inline option if the models are simple enough. This solution is for where the models are complex enough to require separate forms.
+
 ### Update products controller
 
 Inherited resources now needs to know about the relationship and you can add it like this
