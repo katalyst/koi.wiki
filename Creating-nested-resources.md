@@ -76,7 +76,7 @@ resources :products, except: [:index] do
   resources :variants
 end
 ```
-Since the target of the `Back` button from the products is automatically generated, it may also require an additional route *before* these blocks which redirects back to the upper root instead, e.g.
+Since the target of the `Back` button from the second level of nesting (`variants` here) is automatically generated, it may also require an additional route *before* these blocks which redirects back to the upper root instead, e.g.
 
 ```ruby
 # inside namespace :admin
