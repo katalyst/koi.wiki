@@ -80,7 +80,7 @@ Since the target of the `Back` button from the products is automatically generat
 
 ```ruby
 # inside namespace :admin
-route '/products', to: redirect('/admin/categories')
+get '/products', to: redirect('/admin/categories')
 ```
 Deeply nested resources should be avoided where possible; consider using the inline option if the models are simple enough. This solution is for where the models are complex enough to require separate forms.
 
