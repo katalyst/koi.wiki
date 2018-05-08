@@ -38,3 +38,5 @@ SEO settings will be exposed in your application as `seo("setting_name")`.
 
 Here is an example of implementing SEO settings on the front-end:
 [app/layouts/_seo.html.erb](https://github.com/katalyst/ornament/blob/master/lib/generators/ornament/templates/app/views/layouts/_seo.html.erb)
+
+**NOTE:** The default mailer generator for Koi does not include the `locale` option in the generated `thankyou` page, so it may not generate the setting in the admin interface (is it due to no default locale being set?). If it doesn't show up, adding `locale: 'en'` to the parameters seems to fix the issue.
