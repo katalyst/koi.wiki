@@ -36,7 +36,10 @@ This is the technical documentation for developers.
 
 ### Composable Content
 
-* [[Add to existing model|Composable - Add to existing model]]
+* [[Adding to a module|Composable - Adding to a module]]
+* [[Adding new components|Composable - Adding new components]]
+* [[Adding new field types|Composable - Adding new field types]]
+* [[Rendering|Composable - Rendering]]
 
 ### Workflow
 
