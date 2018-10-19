@@ -39,7 +39,7 @@ This is the technical documentation for developers.
 * [[Adding to a module|Composable: Adding to a module]]
 * [[Adding new components|Composable: Adding new components]]
 * [[Adding new field types|Composable: Adding new field types]]
-* [[Rendering|Composable - Rendering]]
+* [[Rendering|Composable: Rendering]]
 
 ### Workflow
 
