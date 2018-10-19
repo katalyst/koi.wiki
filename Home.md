@@ -34,6 +34,10 @@ This is the technical documentation for developers.
 * [[Customising CKEditor]] 
 * [[Customising CRUD views with custom partials|custom-crud-partials]]
 
+### Composable Content
+
+* [[Add to existing model|Composable - Add to existing model]]
+
 ### Workflow
 
 * [SublimeText Snippets](https://github.com/dbaines/sublime-koi-snippets)
