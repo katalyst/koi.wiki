@@ -16,7 +16,7 @@ Add the `composable` concern to your model:
 ```ruby
 # app/models/news_item.rb
 class NewsItem < ApplicationRecord
-  include Composable
+  has_crud composable: true
 end
 ```
 
