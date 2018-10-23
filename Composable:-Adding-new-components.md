@@ -5,7 +5,7 @@ Components can be added in an initializer in eg. `config/initializers/composable
 Components are defined as an array of hashes, eg:
 
 ```ruby
-Koi::ComposableContent.register_components [ [
+Koi::ComposableContent.register_components [
   {
     slug: "my_component",
     name: "My component",
