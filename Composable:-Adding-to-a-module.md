@@ -25,7 +25,7 @@ Add the list of components available for this model to your crud config:
 ```ruby
 # app/models/news_item.rb
 class NewsItem < ApplicationRecord
-  include Composable
+  has_crud composable: true
   crud.config do
     fields composable_data: { type: :composable }
     config :admin do
