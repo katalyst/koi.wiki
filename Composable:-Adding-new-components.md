@@ -1,11 +1,11 @@
 ## Component types
 
-Components are defined as `Koi::ComposableContent.COMPONENTS` and can be defined as an initializer in eg. `config/initializers/composable_components.rb`
+Components can be added in an initializer in eg. `config/initializers/composable_components.rb`
 
 Components are defined as an array of hashes, eg:
 
 ```ruby
-COMPONENTS = [
+Koi::ComposableContent.register_components [ [
   {
     slug: "my_component",
     name: "My component",
