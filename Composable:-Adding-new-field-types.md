@@ -28,12 +28,12 @@ Finally, now that the component is created and has been added to the list of ava
 ```ruby
 # config/initializers/koi/composable_components.rb
 Koi::ComposableContent.register_component {
-      name: "My cool component",
-      slug: "my_cool_component",
-      fields: [{
-        label: "A cool field type",
-        name: "a_cool_field_type",
-        type: "my_cool_custom_field_type",
-      }]
-    }
+  name: "My cool component",
+  slug: "my_cool_component",
+  fields: [{
+    label: "A cool field type",
+    name: "a_cool_field_type",
+    type: "my_cool_custom_field_type",
+  }]
+}
 ```
