@@ -62,3 +62,17 @@ rich_text => ComposableFieldRichtext
 radio_buttons => ComposableFieldRadiobuttons
 text_area => ComposableTextarea
 ```
+
+## Usage
+
+Add to your crud config
+
+```ruby
+crud.config
+  fields composable_data: { type: :composable }
+  config :admin do
+    form fields: [:title, :composable_data],
+         composable: [:my_component]
+  end
+end
+```
