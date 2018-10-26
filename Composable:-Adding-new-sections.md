@@ -40,7 +40,6 @@ Koi::ComposableContent.register_components [
   {
     name: "Section",
     slug: "section",
-    nestable: true,
     icon: "composable_section",
     primary: "section_type",
     fields: [
