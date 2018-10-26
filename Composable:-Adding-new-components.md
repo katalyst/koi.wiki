@@ -44,11 +44,13 @@ Fields can have the following options:
 |name|required|paramterized string|The `name` used for this input field|
 |type|required|parameterized string|The field type is used to determine which react component is rendered for this field, see field types below|
 |hint|optional|string|Hint text for the field|
+|placeholder|optional|string|Placeholder in input field, not applicable to all input field types|
 |defaultValue|optional|string|The default value for the input field|
+|inputData|optional|hash|data attributes on the input field, `{ "foo": "bar" }` will result in `data-foo="bar"`
 |wrapperClass|optioanl|string|Custom class for the form field wrapper - this wrapper is around the label, hint, input field etc.|
 |className|optional|string|Custom class for the input field|
-|data|optional|array, object|Required for select, checkboxes or radios. Can be either an array of values or an array of objects in the format of `[{ name: "User facing value", value: "value that gets saved" }]`|
-|fieldAttributes|optional|object|html attributes for the input field|
+|data|optional|array, hash|Required for select, checkboxes or radios. Can be either an array of values or an array of objects in the format of `[{ name: "User facing value", value: "value that gets saved" }]`|
+|fieldAttributes|optional|hash|html attributes for the input field, eg: `{ required: true }` will result in `required="true"`|
 
 ## Field Types
 
