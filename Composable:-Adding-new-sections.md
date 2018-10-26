@@ -62,7 +62,7 @@ Hopefully in the future this will be a simpler process, such as `Koi::Composable
 
 As mentioned above, when there is no initial section in your composition, an automatic "body" section will be created behind-the-scenes. If you've customised your sections you may not have a "body" section so you may want to change the default fallback section:
 
-```
+```ruby
 #config/initializers/koi/composable_components.rb
 Koi::ComposableContent.fallback_section_type = "my_custom_fallback"
 ```
