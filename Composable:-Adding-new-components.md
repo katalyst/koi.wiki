@@ -43,6 +43,7 @@ Fields can have the following options:
 |label|required|string|The label of the field as it appears to the user|
 |name|required|paramterized string|The `name` used for this input field|
 |type|required|parameterized string|The field type is used to determine which react component is rendered for this field, see field types below|
+|inputType|optional|string|Used for string field types to change the `type` attribute, eg. `inputType: range`|
 |hint|optional|string|Hint text for the field|
 |placeholder|optional|string|Placeholder in input field, not applicable to all input field types|
 |defaultValue|optional|string|The default value for the input field|
