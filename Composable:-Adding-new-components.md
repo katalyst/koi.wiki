@@ -52,6 +52,7 @@ Fields can have the following options:
 |className|optional|string|Custom class for the input field|
 |data|optional|array, hash|Required for select, checkboxes or radios. Can be either an array of values or an array of objects in the format of `[{ name: "User facing value", value: "value that gets saved" }]`|
 |fieldAttributes|optional|hash|html attributes for the input field, eg: `{ required: true }` will result in `required="true"`|
+|fields|optional|array of fields|nested list of fields, specifically for the `repeater` field type|
 
 ## Field Types
 
