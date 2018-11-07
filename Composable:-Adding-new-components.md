@@ -33,6 +33,7 @@ The full list of available options are:
 |icon|optional|parameterized string|The name of the icon that appears next to the component. All icons need to be passed in to the react component in `_form_field_composable.html.erb`|
 |primary|optional|parameterized string|The `name` of the `field` that is used to print a preview of the content of this component in the header of the component|
 |fields|optional|array|A list of fields for the component|
+|message|optional|string|Custom message to display when no fields, will default to "This component doesn't require configuration"|
 
 ### Field options
  
