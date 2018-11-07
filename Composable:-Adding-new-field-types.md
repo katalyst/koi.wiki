@@ -8,9 +8,21 @@ First, let's create your component, eg. `ComposableFieldMycoolcustomfieldtype.js
 
 ```js
 // app/frontend/javascripts/koi/ComposableFieldTypes/ComposableFieldMycoolcustomfieldtype.jsx
+import React from 'react';
+import { Field } from 'react-final-form';
+
 export default class ComposableFieldMycoolcustomfieldtype extends React.Component {
+  render(){
+    <Field
+      component="input"
+      type={this.props.inputType || "text"}
+      {...this.props.helpers.generateFieldAttributes(this.props)}
+    />
+  }
 }
 ```
+
+Check the [react-final-form](https://github.com/final-form/react-final-form) docs for more info on how to use form field components.
 
 ### Add to available types list
 
