@@ -20,16 +20,16 @@ Koi::ComposableContent.register_components [
 ### Validation rules
 
 All validations are written in javascript and live in `app/frontend/javascripts/koi/Composable/ComposableValidations.js`
+Validation rules should only return a value if they fail validation, this value is then used as the error message.
 
 To create custom validation rules there are two steps:
 
 1. Create your function:
 
 ```js
-  const myCustomCheck = (props) => {
-    const { values } = props;
-    if(!values.firstName || !values.lastName) {
-      return "Please enter at least one name";
+  const isPresent = (props) => {
+    if(!props.value) {
+      return "Required";
     }
   }
 ```
@@ -47,7 +47,7 @@ Now you can use "myCustomCheck" as a validation rule in your component config.
 
 ### Validation Properties
 
-Your validation rule get the following properties passed to it:
+Your validation rule get the following properties passed to it as the `props` object:
 
 |var|description|
 |--|--|
@@ -57,7 +57,7 @@ Your validation rule get the following properties passed to it:
 |fields|The configuration for all the fields|
 |values|All the values for the form|
 
-These can be easily accessed using the spread operator:
+These can be easily accessed using object destructuring:
 
 ```js
 const { fields, field, name, values, value } = props;
@@ -68,6 +68,8 @@ Depending on what your rule uses, you may only want to create variables of the t
 ```js
 const { value } = props;
 ```
+
+Of course you can always access them using the object itself, `props.value`, `props.values` etc.
 
 Using these properties, you can create an assortment of various validation rules:
 
