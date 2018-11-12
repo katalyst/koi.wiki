@@ -118,7 +118,7 @@ const anyValues = (props) => {
 }
 ```
 
-Then assign that validation to your component:
+Add it to your validation map, then assign that validation to your component:
 
 ```ruby
 # config/initializers/composable_components.rb
@@ -127,7 +127,7 @@ Koi::ComposableContent.register_components [
   {
     name: "My Component",
     slug: "my_component",
-    validations: ["required"],
+    validations: ["anyValues"],
     fields: [...]
   },
 ]
