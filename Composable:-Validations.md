@@ -1,6 +1,6 @@
 **Work in progress**
 
-### Component Config
+## Component Config
 
 As fields and components can have multiple validations, make sure you define them as arrays in your config:
 
@@ -17,7 +17,7 @@ Koi::ComposableContent.register_components [
 ]
 ```
 
-### Validation rules
+## Validation rules
 
 All validations are written in javascript and live in `app/frontend/javascripts/koi/Composable/ComposableValidations.js`
 Validation rules should only return a value if they fail validation, this value is then used as the error message.
@@ -49,7 +49,7 @@ Now you can use "isPresent" as a validation rule in your component config:
   validations: ["isPresent"],
 ```
 
-### Validation Properties
+## Validation Properties
 
 Your validation rule get the following properties passed to it as the `props` object:
 
@@ -95,6 +95,6 @@ Using these properties, you can create an assortment of various validation rules
   }
 ```
 
-### Inherent validation rules
+## Inherent validation rules
 
 If your field has `required: true` or `fieldAttributes.required = true` it will automatically adopt the `required` validation, which is the same as our example `isPresent` validation above.
