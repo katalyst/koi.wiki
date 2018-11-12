@@ -42,6 +42,7 @@ This is the technical documentation for developers.
 * [[Adding new sections|Composable: Adding new sections]]
 * [[Validations|Composable: Validations]]
 * [[Rendering|Composable: Rendering]]
+* [[Other settings|Composable: Other settings]]
 
 ### Workflow
 
