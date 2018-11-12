@@ -89,7 +89,7 @@ Using these properties, you can create an assortment of various validation rules
     }
     // Are there are values at all?
     if(Object.keys(values).length === 0) {
-      return "Please fill in atleast one field";
+      return "Please fill in at least one field";
     }
     // Is first_name or last_name present?
     if(!values.first_name || !values.last_name) {
@@ -113,7 +113,7 @@ For example:
 const anyValues = (props) => {
   let { values } = props;
   if(Object.keys(values).length === 0) {
-    return "At least one field is required";
+    return "Please fill in at least one field";
   }
 }
 ```
