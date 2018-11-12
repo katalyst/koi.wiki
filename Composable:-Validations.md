@@ -11,8 +11,11 @@ Koi::ComposableContent.register_components [
   {
     name: "My Component",
     slug: "my_component",
-    validations: ["required"],
-    fields: [...]
+    fields: [{
+      label: "My field",
+      name: "my_field",
+      validations: ["required"],
+    }]
   },
 ]
 ```
@@ -98,3 +101,34 @@ Using these properties, you can create an assortment of various validation rules
 ## Inherent validation rules
 
 If your field has `required: true` or `fieldAttributes.required = true` it will automatically adopt the `required` validation, which is the same as our example `isPresent` validation above.
+
+## Component validations
+
+Components can be validated as a whole, be careful to only use validation rules that take `values` or `fields` as there is no `value`, `field`, or `name`.
+
+For example:
+
+```js
+// Component has at least one filled in field
+const anyValues = (props) => {
+  let { values } = props;
+  if(Object.keys(values).length === 0) {
+    return "At least one field is required";
+  }
+}
+```
+
+Then assign that validation to your component:
+
+```ruby
+# config/initializers/composable_components.rb
+
+Koi::ComposableContent.register_components [
+  {
+    name: "My Component",
+    slug: "my_component",
+    validations: ["required"],
+    fields: [...]
+  },
+]
+```
