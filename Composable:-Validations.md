@@ -38,12 +38,16 @@ To create custom validation rules there are two steps:
 
 ```js
   const validationRules = {
-    ....
-    "myCustomCheck": myCustomCheck
+    ...
+    "isPresent": isPresent,
   }
 ```
 
-Now you can use "myCustomCheck" as a validation rule in your component config.
+Now you can use "isPresent" as a validation rule in your component config:
+
+```
+  validations: ["isPresent"],
+```
 
 ### Validation Properties
 
@@ -93,4 +97,4 @@ Using these properties, you can create an assortment of various validation rules
 
 ### Inherent validation rules
 
-If your field has `required: true` or `fieldAttributes.required = true` it will automatically adopt the `required` validation.
+If your field has `required: true` or `fieldAttributes.required = true` it will automatically adopt the `required` validation, which is the same as our example `isPresent` validation above.
