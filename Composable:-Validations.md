@@ -1,5 +1,3 @@
-**Work in progress**
-
 ## Component Config
 
 As fields and components can have multiple validations, make sure you define them as arrays in your config:
