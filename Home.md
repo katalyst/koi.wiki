@@ -40,6 +40,7 @@ This is the technical documentation for developers.
 * [[Adding new components|Composable: Adding new components]]
 * [[Adding new field types|Composable: Adding new field types]]
 * [[Adding new sections|Composable: Adding new sections]]
+* [[Validations|Composable: Validations]]
 * [[Rendering|Composable: Rendering]]
 
 ### Workflow
