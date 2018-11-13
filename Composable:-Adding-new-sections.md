@@ -30,6 +30,11 @@ Your resulting JSON will always have sections and will look something like this:
 
 From a koi implementation point of view, **sections are optional**. If you aren't going to use them on the front-end, there's no reason to add the complexity of sections to the content entry process.
 
+### Drafting
+
+When marking a section as draft, it will mark all children components as draft too.  
+This behaviour can be disabled with `Koi::ComposableContent.section_drafting_for_children = false`  
+
 ### Defining section types
 
 You can add the following line to your config to customise the section types:
