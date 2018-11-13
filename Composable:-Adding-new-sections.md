@@ -32,8 +32,13 @@ From a koi implementation point of view, **sections are optional**. If you aren'
 
 ### Defining section types
 
-All you need to do is override the section component and define some custom data.
-Say you want to change the sections to "large", "medium" and "small":
+You can add the following line to your config to customise the section types:
+
+```ruby
+Koi::ComposableContent.section_types = ["Large", "Medium", "Small"]
+```
+
+If you need to add other fields to your section type, you can simply customise the section component by registering another component named "Section":
 
 ```ruby
 Koi::ComposableContent.register_components [
@@ -49,13 +54,16 @@ Koi::ComposableContent.register_components [
         type: "select",
         className: "form--auto",
         data: ["large", "medium", "small"],
-      }
+      },
+      {
+        label: "Background Image",
+        name: "background_image",
+        type: "asset",
+      },
     ]
   },
 ]
 ```
-
-Hopefully in the future this will be a simpler process, such as `Koi::ComposableContent.section_types = ["Large", "Medium", "Small"]`
 
 ### Changing fallback section type
 
