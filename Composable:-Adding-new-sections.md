@@ -33,7 +33,11 @@ From a koi implementation point of view, **sections are optional**. If you aren'
 ### Drafting
 
 When marking a section as draft, it will mark all children components as draft too.  
-This behaviour can be disabled with `Koi::ComposableContent.section_drafting_for_children = false`  
+This behaviour can be disabled with:
+
+```ruby
+Koi::ComposableContent.section_drafting_for_children = false
+```
 
 ### Defining section types
 
