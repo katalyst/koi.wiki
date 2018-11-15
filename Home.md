@@ -13,6 +13,7 @@ This is the technical documentation for developers.
 * [[Common Issues]]
 * [[Joining an existing project]]  
 * [[Creating your first module]]
+* [[Bash scripts]]
 
 ### Generators
 
