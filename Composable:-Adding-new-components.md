@@ -33,7 +33,8 @@ The full list of available options are:
 |icon|optional|parameterized string|The name of the icon that appears next to the component. All icons need to be passed in to the react component in `_form_field_composable.html.erb`|
 |primary|optional|parameterized string|The `name` of the `field` that is used to print a preview of the content of this component in the header of the component|
 |fields|optional|array|A list of fields for the component|
-|message|optional|string|Custom message to display when no fields, will default to "This component doesn't require configuration"|
+|message|optional|string|Introductory message for the component. If there are no fields for the component, it will default to "This component doesn't require configuration"|
+|messageType|optional|string|Option to provide alternate styling to the message. Currently only supports "passive" to add a grey background|
 
 ### Field options
  
@@ -43,7 +44,7 @@ Fields can have the following options:
 |--|--|--|--|
 |label|required|string|The label of the field as it appears to the user|
 |name|required|paramterized string|The `name` used for this input field|
-|type|required|parameterized string|The field type is used to determine which react component is rendered for this field, see field types below|
+|type|optional|parameterized string|The field type is used to determine which react component is rendered for this field, see field types below. If no type is specified will default to `string`|
 |inputType|optional|string|Used for string field types to change the `type` attribute, eg. `inputType: range`|
 |hint|optional|string|Hint text for the field|
 |placeholder|optional|string|Placeholder in input field, not applicable to all input field types|
