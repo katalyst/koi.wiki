@@ -42,6 +42,7 @@ This is the technical documentation for developers.
 * [[Adding new field types|Composable: Adding new field types]]
 * [[Adding new sections|Composable: Adding new sections]]
 * [[Validations|Composable: Validations]]
+* [[Conditional Fields|Composable: Conditional Fields]]
 * [[Rendering|Composable: Rendering]]
 * [[Other settings|Composable: Other settings]]
 
