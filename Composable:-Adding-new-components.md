@@ -78,9 +78,9 @@ crud.config
   fields composable_data: { type: :composable }
   config :admin do
     form fields: [:title, :composable_data],
-         composable: [
+         composable: {
            main: [:my_component]
-         ]
+         }
   end
 end
 ```
