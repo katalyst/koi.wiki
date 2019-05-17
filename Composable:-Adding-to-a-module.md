@@ -30,7 +30,9 @@ class NewsItem < ApplicationRecord
     fields composable_data: { type: :composable }
     config :admin do
       form    fields: [:title, :composable_data],
-              composable: [:section, :text, :heading, :rich_text, :google_ad, :related_news_items]
+              composable: [
+                main: [:section, :text, :heading, :rich_text, :google_ad, :related_news_items]
+              ]
     end
   end
 end
