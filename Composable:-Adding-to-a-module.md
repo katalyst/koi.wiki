@@ -38,8 +38,25 @@ class NewsItem < ApplicationRecord
 end
 ```
 
+### Groups
+
+You can (optionally) create multiple groups to manage different composable sections, eg:
+
+```ruby
+composable: [
+  main: [:section, :text, :heading, :rich_text, :google_ad, :related_news_items],
+  sidebar: [:promo_item, :text, :heading],
+]
+```
+
 ### Add the composable partial to your view
 
+Remember to pass in the group you want to render
+
 ```erb
-<%= render "/shared/composables", sections: resource.composable_sections_with_drafts %>
+Main content:
+<%= render "/shared/composables", sections: resource.composable_sections_with_drafts(:main) %>
+
+Sidebar content:
+<%= render "/shared/composables", sections: resource.composable_sections_with_drafts(:sidebar) %>
 ```
