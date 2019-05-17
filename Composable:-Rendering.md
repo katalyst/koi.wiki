@@ -13,11 +13,21 @@ You can take advantage of `JSON.pretty_generate` to render the JSON in a readabl
 </pre>
 ```
 
+By passing no group in you will get the entire JSON object with all groups.
+
+You can pass in the group name to get just the JSON data for that group:
+
+```ruby
+<pre>
+  <%= JSON.pretty_generate resource.composable_json(:main) -%>
+</pre>
+```
+
 ### Formatted data
 
 You can use `resource.composable_sections` to get all the data formatted in to a nested hash grouped by sections. By default this will exclude all draft components.
 
-If you would like to include drafts as well, you can use `resource.composable_sections_with_drafts`  
+If you would like to include drafts as well, you can use `resource.composable_sections_with_drafts(:main)`  
 
 ## Default partial system
 
@@ -25,7 +35,7 @@ Koi will generate some composable partials in `app/views/shared`
 This can be used out of the box by simply dropping the default partial in to your page:
 
 ```ruby
-<%= render "/shared/composables", sections: resource.composable_sections_with_drafts %>
+<%= render "/shared/composables", sections: resource.composable_sections_with_drafts(:main) %>
 ```
 
 There are two groups of partials, `composable_sections` and `composable_components`.  
