@@ -30,9 +30,9 @@ class NewsItem < ApplicationRecord
     fields composable_data: { type: :composable }
     config :admin do
       form    fields: [:title, :composable_data],
-              composable: [
+              composable: {
                 main: [:section, :text, :heading, :rich_text, :google_ad, :related_news_items]
-              ]
+              }
     end
   end
 end
@@ -43,10 +43,10 @@ end
 You can (optionally) create multiple groups to manage different composable sections, eg:
 
 ```ruby
-composable: [
+composable: {
   main: [:section, :text, :heading, :rich_text, :google_ad, :related_news_items],
   sidebar: [:promo_item, :text, :heading],
-]
+}
 ```
 
 ### Add the composable partial to your view
