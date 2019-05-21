@@ -7,8 +7,8 @@ Components are defined as an array of hashes, eg:
 ```ruby
 Koi::ComposableContent.register_components [
   {
-    slug: "my_component",
-    name: "My component",
+    name: "my_component",
+    label: "My component",
     fields: [
       {
         label: "Component Text",
@@ -20,7 +20,7 @@ Koi::ComposableContent.register_components [
 ]
 ```
 
-At the absolute minimum, a component **must** have a `name` and a `slug`.
+At the absolute minimum, a component **must** have a `name` and a `label`.
 
 ### Component options
 
@@ -28,8 +28,8 @@ The full list of available options are:
 
 |key|required|type| |
 |--|--|--|--|
-|name|required|string|The name as it appears to the user|
-|slug|required|parameterized string|Required and must be unique, also used to determine which partial to render on the front-end|
+|slug|required|string|The name as it appears to the user|
+|name|required|parameterized string|Required and must be unique, also used to determine which partial to render on the front-end|
 |icon|optional|parameterized string|The name of the icon that appears next to the component. All icons need to be passed in to the react component in `_form_field_composable.html.erb`|
 |primary|optional|parameterized string|The `name` of the `field` that is used to print a preview of the content of this component in the header of the component|
 |fields|optional|array|A list of fields for the component|
@@ -68,6 +68,13 @@ rich_text => ComposableFieldRichtext
 radio_buttons => ComposableFieldRadiobuttons
 text_area => ComposableTextarea
 ```
+
+Koi comes with these custom field types:  
+* `asset` for picking images/documents from the asset manager  
+* `colour` for a colour picker (using jquery minicolor)
+* `date` for a datepicker (using jquery-ui-datepicker)
+* `rich_text` for a CKEditor wysiwyg field
+
 
 ## Usage
 
