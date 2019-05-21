@@ -37,6 +37,8 @@ This is the technical documentation for developers.
 
 ### Composable Content
 
+External library (as of Koi 3.1.4) available at [react-composable-content](https://github.com/katalyst/react-composable-content)
+
 * [[Adding to a module|Composable: Adding to a module]]
 * [[Adding new components|Composable: Adding new components]]
 * [[Adding new field types|Composable: Adding new field types]]
