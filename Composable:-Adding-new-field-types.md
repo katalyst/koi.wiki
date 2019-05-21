@@ -7,7 +7,7 @@ Let's say we want to create a field type `my_cool_custom_field_type`
 First, let's create your component, eg. `ComposableFieldMycoolcustomfieldtype.jsx`, ensuring that the name of the javascript class is the same, `ComposableFieldMycoolcustomfieldtype`, eg:
 
 ```js
-// app/frontend/javascripts/koi/ComposableFieldTypes/ComposableFieldMycoolcustomfieldtype.jsx
+// app/frontend/javascripts/koi/KoiComposable/Fields/ComposableFieldMycoolcustomfieldtype
 import React from 'react';
 import { Field } from 'react-final-form';
 
@@ -26,11 +26,19 @@ Check the [react-final-form](https://github.com/final-form/react-final-form) doc
 
 ### Add to available types list
 
-Add to the list of field types in `ComposableFieldTypes.jsx`:
+Add to your customFormFieldComponents list in KoiComposable:
 
 ```js
-// app/frontend/javascripts/koi/ComposableFieldTypes/ComposableFieldTypes.jsx
-export {default as ComposableFieldMycoolcustomfieldtype} from "./ComposableFieldMycoolcustomfieldtype";
+// app/frontend/javascripts/koi/KoiComposable/KoiComposable.jsx
+import ComposableFieldMycoolcustomfieldtype from './Fields/ComposableFieldMycoolcustomfieldtype';
+
+<Composable
+  ...
+  customFormFieldComponents={{
+    ComposableFieldMycoolcustomfieldtype,
+  }}
+  ...
+/>
 ```
 
 ### Use!
