@@ -132,3 +132,4 @@ Koi::Menu.items = {
   }
 }
 ```
+You may need to restart the server for the menu change to show.
