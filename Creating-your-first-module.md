@@ -115,7 +115,7 @@ Since we've explicitly said what routes the user can access in our routes, we ne
 ```
 views/blog_posts/_form.html.erb
 views/blog_posts/edit.html.erb
-views/blog_posts/show.html.erb
+views/blog_posts/new.html.erb
 ```
 
 You'll need to go in to the remaining `index.html.erb` and `show.html.erb` and remove any links to those routes. 
