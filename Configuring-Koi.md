@@ -55,7 +55,7 @@ Koi::PriorityMenu.items = [
 
 ### Asset Manager
 
-Asset manager has some global settings under `Koi::KoiAsset` or you can modify the document/image settings specifically with either `Koi::KoiAsset::Document` and `Koi::KoiAsset::Image``:
+Asset manager has some global settings under `Koi::KoiAsset` or you can modify the document/image settings specifically with either `Koi::KoiAsset::Document` and ``Koi::KoiAsset::Image``:
 
 ```ruby
 Koi::KoiAsset.unkown_image = 'koi/application/icon-file-unknown.png'
