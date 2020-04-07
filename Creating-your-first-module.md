@@ -52,7 +52,7 @@ app/serializers/blog_post_serializer.rb
 app/controllers/admin/blog_posts_controller.rb
 ```
 
-Unless you're doing something quite complex, we shouldn't need to touch any files other than `app/models/blog_post.rb`, so let's jump in to that file and start customising. 
+Unless you're doing something quite complex, we shouldn't need to touch any files other than `app/models/blog_post.rb`, so let's jump into that file and start customising. 
 
 Let's add some validations. Title, short description and long description are good ones to require I think.
 I'll also set up my fields using [[Crud Config]] and define a cropped image that the uploader creates. 
@@ -118,11 +118,11 @@ views/blog_posts/edit.html.erb
 views/blog_posts/new.html.erb
 ```
 
-You'll need to go in to the remaining `index.html.erb` and `show.html.erb` and remove any links to those routes. 
+You'll need to go into the remaining `index.html.erb` and `show.html.erb` and remove any links to those routes. 
 
 ### Add the new module to the koi menu
 
-Finally we need to add the module to the koi menu. Open up `koi.rb` and add it to the list of modules:
+Finally, we need to add the module to the koi menu. Open up `koi.rb` and add it to the list of modules:
 
 ```
 Koi::Menu.items = {
@@ -132,4 +132,4 @@ Koi::Menu.items = {
   }
 }
 ```
-You may need to restart the server for the menu change to show.
+You will need to restart the server for the menu change to show.
